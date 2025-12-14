@@ -37,9 +37,20 @@ class FizzBuzzTest {
         // GIVEN :préparer l’objet FizzBuzz (instancié dans @BeforeEach)
 
         // WHEN : on appelle la méthode ()
-        String result = fizzBuzz.fizzBuzz_de();
+        String result = fizzBuzz.fizzBuzz_de(1);
 
         // THEN : le résultat attendu est "1"
         assertEquals("1", result);
+    }
+    @Test
+
+    public void Should_return_2_if_Number_is_2() {
+        // GIVEN :préparer l’objet FizzBuzz (instancié dans @BeforeEach)
+
+        // WHEN : on appelle la méthode ()
+        String result = fizzBuzz.fizzBuzz_de(2);
+
+        // THEN : le résultat attendu est "2"
+        assertEquals("2", result);
     }
 }
