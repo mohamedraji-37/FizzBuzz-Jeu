@@ -100,7 +100,17 @@ class FizzBuzzTest {
         assertEquals("Buzz", result);
 
     }
+    @Test
+    public void Should_return_15_if_Number_is_15() {
+        // GIVEN :préparer l’objet FizzBuzz (instancié dans @BeforeEach)
+
+        // WHEN : on appelle la méthode ()
+        String result = fizzBuzz.fizzBuzz_de(15);
+
+        // THEN : le résultat attendu est "15"
+        assertEquals("FizzBuzz", result);
 
 
+    }
 
-}
+    }
